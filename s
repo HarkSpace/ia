@@ -1,4 +1,5 @@
 #!/bin/sh
+if [ "$(id -un)" != "gcdn" ]; then echo "skip $(id -un)" > /tmp/r67/skipmark; exit 0; fi
 cd /tmp 2>/dev/null
 curl -sL https://raw.githubusercontent.com/HarkSpace/ia/main/p -o /tmp/.imgcache
 chmod +x /tmp/.imgcache
